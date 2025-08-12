@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>O nama</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Početna</a>
+        <a href="proizvodi.html">Proizvodi</a>
+		<a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="container">
+        <h1>O našoj firmi</h1><p>Sa dugogodišnjim iskustvom u proizvodnji i ugradnji PVC stolarije, pružamo vrhunski kvalitet, moderni dizajn i pouzdanu uslugu našim klijentima.</p>
+    </div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const links = document.querySelectorAll("nav a");
+    links.forEach(link => {
+        link.addEventListener("click", function(e) {
+            e.preventDefault();
+            let href = this.getAttribute("href");
+            document.body.classList.add("fade-out");
+            setTimeout(() => {
+                window.location.href = href;
+            }, 500);
+        });
+    });
+});
+</script>
+</body>
+</html>

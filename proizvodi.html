@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Proizvodi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Početna</a>
+        <a href="o-nama.html">O nama</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="container">
+        <h1>Galerija proizvoda</h1><div class='gallery'><img src='img/slika1.jpg' alt='Proizvod 1'><img src='img/slika2.jpg' alt='Proizvod 2'><img src='img/slika3.jpg' alt='Proizvod 3'><img src='img/slika4.jpg' alt='Proizvod 4'><img src='img/slika5.jpg' alt='Proizvod 5'><img src='img/slika6.jpg' alt='Proizvod 6'><img src='img/slika7.jpg' alt='Proizvod 7'><img src='img/slika8.jpg' alt='Proizvod 8'><img src='img/slika9.jpg' alt='Proizvod 9'></div>
+    </div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const links = document.querySelectorAll("nav a");
+    links.forEach(link => {
+        link.addEventListener("click", function(e) {
+            e.preventDefault();
+            let href = this.getAttribute("href");
+            document.body.classList.add("fade-out");
+            setTimeout(() => {
+                window.location.href = href;
+            }, 500);
+        });
+    });
+});
+</script>
+</body>
+</html>
